@@ -1,0 +1,5 @@
+streamlit
+flagsmith
+google-genai
+pandas
+python-dotenv
